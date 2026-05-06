@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 
+import top.starwindv.acadia.recipes.minecraft.blasting.*;
 import top.starwindv.acadia.recipes.minecraft.crafting.*;
 import top.starwindv.acadia.recipes.minecraft.smelting.*;
 import top.starwindv.acadia.traits.RecipeTrait;
@@ -34,7 +35,8 @@ public class RecipeBuilder extends FabricRecipeProvider {
         GunPowder::new,
         Lead::new,
         TNT::new,
-        SlimeBall::new
+        SlimeBall::new,
+        QuartzFromSandstone::new
     );
 
     @Override

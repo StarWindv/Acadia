@@ -1,4 +1,4 @@
-package top.starwindv.acadia.recipes.minecraft.smelting;
+package top.starwindv.acadia.recipes.minecraft.blasting;
 
 import net.minecraft.data.recipes.FinishedRecipe;
 import net.minecraft.data.recipes.RecipeCategory;
@@ -13,7 +13,7 @@ import java.util.function.Consumer;
 public class QuartzFromGranite implements RecipeTrait {
     @Override
     public void generateRecipe(Consumer<FinishedRecipe> exporter) {
-        smelting(Items.GRANITE, Items.QUARTZ);
+        blasting(Items.GRANITE, Items.QUARTZ);
         SimpleCookingRecipeBuilder.blasting(
             Ingredient.of(Items.GRANITE),
             RecipeCategory.MISC,

@@ -17,6 +17,9 @@ public interface RecipeTrait {
     default void smelting(Item from, Item to) {
         LOGGER.info("[Acadia DataGen | Smelting] {} -> {}", from, to);
     }
+    default void blasting(Item from, Item to) {
+        LOGGER.info("[Acadia DataGen | Blasting] {} -> {}", from, to);
+    }
     default void smoking(Item from, Item to) {
         LOGGER.info("[Acadia DataGen | Smoking] {} -> {}", from, to);
     }
