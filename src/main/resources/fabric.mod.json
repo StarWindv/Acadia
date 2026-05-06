@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 1,
+    "id": "acadia",
+    "version": "${version}",
+    "name": "Acadia",
+    "description": "阿卡狄亚之纱附属模组-I型",
+    "authors": [
+        "星灿长风v(StarWindv)"
+    ],
+    "contact": {
+        "homepage": "https://fabricmc.net/",
+        "sources": "https://github.com/starwindv/Acadia"
+    },
+    "license": "GPL-3.0-Only",
+    "icon": "assets/acadia/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "top.starwindv.acadia.Acadia"
+        ],
+        "fabric-datagen": [
+            "top.starwindv.acadia.AcadiaDataGenerator"
+        ]
+    },
+    "mixins": [
+        "acadia.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.2",
+        "minecraft": "~1.20.1",
+        "java": ">=17",
+        "fabric-api": "*"
+    }
+}
